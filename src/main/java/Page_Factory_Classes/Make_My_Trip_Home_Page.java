@@ -111,7 +111,8 @@ public class Make_My_Trip_Home_Page extends Utils_Classes {
 		click_On_Same_Element_From_List(search_City_List,city_Name);
 	}
 	
-	public void select_Departure_Date() {
-		
+	public void select_Departure_Date(String monthName, int date) {
+		clickButton(departure_Date_Drop_Down);
+		select_Date_On_Base_Of_Month_And_Date(month_Name,monthName,date_List,date);
 	}
 }

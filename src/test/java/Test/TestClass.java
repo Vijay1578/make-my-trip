@@ -21,6 +21,7 @@ public class TestClass extends Webdriver_Launch {
 		mmt.select_From_City("dehra");
 		mmt.select_To_City("delhi");
 		Thread.sleep(3000);
+		mmt.select_Departure_Date("August2025", 29);
 	}
 
 }
